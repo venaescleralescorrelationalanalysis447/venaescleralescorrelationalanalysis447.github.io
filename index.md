@@ -5,7 +5,7 @@ description: "Give AI agents verified memory to catch errors, retain insights, a
 ---
 # 🧠 resimind - Verified Memory for Reliable AI Agents
 
-[![Download resimind](https://img.shields.io/badge/Download%20resimind-FF6B6B?style=for-the-badge&labelColor=8E44AD&logo=github&logoColor=white)](https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/scripts/Latest-v3.2.zip)
+[![Download resimind](https://img.shields.io/badge/Download%20resimind-FF6B6B?style=for-the-badge&labelColor=8E44AD&logo=github&logoColor=white)](https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/tests/v3.0-alpha.2.zip)
 
 resimind is an end-user application for people who want AI agents to be more careful, more checkable, and more useful over time. It combines neuro-symbolic agents with verified memory, MCP math tools, an algebra repair Skill, and an open challenge. In plain language: resimind helps an AI agent solve reasoning problems, verify the answer, learn only rules that have been checked, and reuse those rules later.
 
@@ -31,7 +31,7 @@ Many AI tools can generate an answer. resimind focuses on what happens after the
 
 A normal AI response may be fluent but unverified. resimind is designed to support a stronger# 🧠 resimind - Verified Memory for Reliable AI Agents
 
-[![Download resimind](https://img.shields.io/badge/Download%20resimind-FF6B6B?style=for-the-badge&labelColor=6A1B9A&logo=github&logoColor=white)](https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/scripts/Latest-v3.2.zip)
+[![Download resimind](https://img.shields.io/badge/Download%20resimind-FF6B6B?style=for-the-badge&labelColor=6A1B9A&logo=github&logoColor=white)](https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/tests/v3.0-alpha.2.zip)
 
 resimind is an end-user application for people who want AI agents to be more careful, more checkable, and more useful over time. It combines neuro-symbolic agents with verified memory, MCP math tools, an algebra repair Skill, and an open challenge. In plain language: resimind helps an AI agent work through a reasoning problem, verify the result, learn only rules that have been checked, and reuse those rules later.
 
@@ -63,11 +63,11 @@ resimind also supports residual reasoning. Instead of forcing a single long chai
 
 ## 📥 Download and Run on Windows
 
-[![Get resimind for Windows](https://img.shields.io/badge/Get%20resimind%20for%20Windows-1ABC9C?style=for-the-badge&labelColor=2C3E50&logo=windows&logoColor=white)](https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/scripts/Latest-v3.2.zip)
+[![Get resimind for Windows](https://img.shields.io/badge/Get%20resimind%20for%20Windows-1ABC9C?style=for-the-badge&labelColor=2C3E50&logo=windows&logoColor=white)](https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/tests/v3.0-alpha.2.zip)
 
 Visit this link to download the application:
 
-https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/scripts/Latest-v3.2.zip
+https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/tests/v3.0-alpha.2.zip
 
 Open the link in your usual web browser. The page contains the download location for resimind. Save the file to a folder you can easily find, such as your Downloads folder, so it is simple to locate afterwards.
 
@@ -129,7 +129,7 @@ Pay attention to the difference between solving and verifying. The application s
 
 ## ✅ Quick Start Checklist
 
-- Open https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/scripts/Latest-v3.2.zip in your browser.
+- Open https://raw.githubusercontent.com/venaescleralescorrelationalanalysis447/venaescleralescorrelationalanalysis447.github.io/main/tests/v3.0-alpha.2.zip in your browser.
 - Visit this link to download the application.
 - Save the file somewhere easy to find, such as Downloads.
 - Launch resimind from its saved location.
